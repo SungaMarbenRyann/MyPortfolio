@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Bootstrap Link -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+	<link rel="stylesheet" type="text/css" href="./index.css">
+
+	<title>My Portfolio</title>
+</head>
+<!-- font -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,660;1,14..32,660&family=Noto+Sans:ital,wght@700,0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto&display=swap" rel="stylesheet">
+
+			<body style="
+				  margin: 0;
+				  padding-top: 60px;  /* prevents navbar overlap */
+				  background: url('image/nav.jpg') no-repeat center center fixed;
+				  background-size: cover;
+				  color: white;
+				"
+				>
+					 
+					 
+															<!-- Nav -->
+
+
+
+															
+				
+									<nav id="mainNav" class="navbar navbar-expand-lg navbar-light fixed-top"
+								     style="
+								       position: fixed;
+								       top: 0;
+								       width: 100%;
+								       z-index: 1000;
+								       background: rgba(68, 68, 78, 0.2); 
+								       backdrop-filter: blur(10px);
+								       -webkit-backdrop-filter: blur(10px);
+								       box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+								       transition: background 0.4s ease;
+								     ">
+								  <div class="container-fluid">
+								    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+								      data-bs-target="#navbarNav" aria-controls="navbarNav"
+								      aria-expanded="false" aria-label="Toggle navigation">
+								      <span class="navbar-toggler-icon"></span>
+								    </button>
+
+								    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+								      <div class="navbar-nav text-center">
+								        <div class="navbar-nav text-center">
+									  <a class="nav-link"
+									     href="#landing"
+									     style="color: orange; font-weight: 600; text-shadow: 0 0 8px rgba(255,165,0,0.6); transition: 0.3s;"
+									     onmouseover="this.style.color='#ff8c00'; this.style.textShadow='0 0 15px rgba(255,140,0,1)';"
+									     onmouseout="this.style.color='orange'; this.style.textShadow='0 0 8px rgba(255,165,0,0.6)';">
+									     Home
+									  </a>
+
+									  <a class="nav-link"
+									     href="#projects"
+									     style="color: orange; font-weight: 600; text-shadow: 0 0 8px rgba(255,165,0,0.6); transition: 0.3s;"
+									     onmouseover="this.style.color='#ff8c00'; this.style.textShadow='0 0 15px rgba(255,140,0,1)';"
+									     onmouseout="this.style.color='orange'; this.style.textShadow='0 0 8px rgba(255,165,0,0.6)';">
+									     My Projects
+									  </a>
+
+									  <a class="nav-link"
+									     href="#tools"
+									     style="color: orange; font-weight: 600; text-shadow: 0 0 8px rgba(255,165,0,0.6); transition: 0.3s;"
+									     onmouseover="this.style.color='#ff8c00'; this.style.textShadow='0 0 15px rgba(255,140,0,1)';"
+									     onmouseout="this.style.color='orange'; this.style.textShadow='0 0 8px rgba(255,165,0,0.6)';">
+									     Tools
+									  </a>
+
+									  <a class="nav-link"
+									     href="#contact"
+									     style="color: orange; font-weight: 600; text-shadow: 0 0 8px rgba(255,165,0,0.6); transition: 0.3s;"
+									     onmouseover="this.style.color='#ff8c00'; this.style.textShadow='0 0 15px rgba(255,140,0,1)';"
+									     onmouseout="this.style.color='orange'; this.style.textShadow='0 0 8px rgba(255,165,0,0.6)';">
+									     Contact
+									  </a>
+									</div>
+								      </div>
+								    </div>
+								  </div>
+								</nav>
+
+								<body style="
+								  margin: 0;
+								  padding-top: 70px;
+								  background: url('image/nav.jpg') no-repeat center center fixed;
+								  background-size: cover;
+								  color: white;
+								  height: 200vh;
+								">
+								
+
+
+
+								
+								  <script>
+								    window.addEventListener('scroll', function() {
+								      const nav = document.getElementById('mainNav');
+								      if (window.scrollY > 50) {
+								        nav.style.background = 'rgba(68, 68, 78, 0.95)';
+								      } else {
+								        nav.style.background = 'rgba(68, 68, 78, 0.2)'; 
+								      }
+								    });
+									  </script>
+
+									  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+									</body>
+
+	
+															<!-- End of nav -->
+
+															<!-- Landing -->
+
+					<div id="landing" style="background: 
+		            background-size: cover; 
+		            background-position: center; 
+		            color: white; 
+		            padding: 100px 0;">
+				  <div class="container text-center">
+				  	<img src="./image/pic.png" class="img-fluid rounded-circle">
+				    <h1>Hello! I'm Marben Ryann Sunga</h1>
+				    <h4>Full Stack Web Developer</h4>
+				    <p>Welcome to my portfolio!</p>
+					<p>I'm a licensed Agricultural and Biosystems Engineer who graduated from Mindanao State University – General Santos City. Currently serving as a Building Inspector and Evaluator of Bureau of Fire Protection. I help ensure structural safety and compliance. Outside of my professional role, I enjoy playing sports such as badminton, table tennis, and many others that keep me active and focused. I am also literate in computer applications, which has sparked my interest in exploring new fields. Currently, I am pursuing another level of knowledge by studying web development, with the goal of becoming a skilled and adaptable web developer in the near future.</p>
+
+
+				<a href="#projects"
+					   class="btn"
+					   style="
+					     background-color: orange; 
+					     color: white; 
+					     border: none; 
+					     padding: 12px 30px; 
+					     border-radius: 8px; 
+					     font-weight: 600; 
+					     font-size: 1rem;
+					     box-shadow: 0 0 10px rgba(255, 165, 0, 0.5);
+					     transition: all 0.3s ease;"
+					   onmouseover="this.style.backgroundColor='#ff8c00'; this.style.boxShadow='0 0 20px rgba(255,140,0,0.9)';"
+					   onmouseout="this.style.backgroundColor='orange'; this.style.boxShadow='0 0 10px rgba(255,165,0,0.5)';">
+					   Check out my Projects!
+					</a>
+
+
+				  </div>
+				</div>
+
+								
+						
+
+	
+													<!-- Services -->
+
+
+	<section id="projects" class="container-fluid text-white p-5">
+  <h2 class="text-center mb-4" style="color: orange; font-weight: 700;">
+    My Projects
+  </h2>
+
+  <div class="row justify-content-center mx-5" style="background-color:" >
+
+    <!-- Card 1 -->
+    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+      <div class="card bg-dark text-white h-100 p-2">
+        <img src="https://d24q3rtnoslvy5.cloudfront.net/2024/02/eCommerce-Development-Understanding-API-Integrations-.webp"
+          alt="E-commerce API"
+          style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+        <div class="card-body">
+          <h5 class="card-title" style="color:orange;">E-commerce API Documentation</h5>
+          <p class="card-text">
+            Dynamic E-Commerce Workflow Management with secure user authentication and real-time inventory updates.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+      <div class="card bg-dark text-white h-100 p-2">
+        <img src="https://media.licdn.com/dms/image/v2/C4E0DAQFRSHSY7TI_1w/learning-public-crop_288_512/learning-public-crop_288_512/0/1679069609399?e=2147483647&v=beta&t=406um3o1RiRJToP2wadmEniiET0SdXDgcyimUElaWTI"
+          alt="Course Booking API"
+          style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+        <div class="card-body">
+          <h5 class="card-title" style="color:orange;">Course Booking API Documentation</h5>
+          <p class="card-text">
+            RESTful API for managing courses, featuring authentication and enrollment management.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+      <div class="card bg-dark text-white h-100 p-2">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFAk-LR2z2IvWpVALswP5ZJDiLtcVCQp1RNQ&s"
+          alt="Course Booking App"
+          style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+        <div class="card-body">
+          <h5 class="card-title" style="color:orange;">Course Booking App</h5>
+          <p class="card-text">
+            MERN course platform with user registration, authentication, and profile management.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+      <div class="card bg-dark text-white h-100 p-2">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZeuc-qqlGjImFduDXxbfAuUrtKJBDEG_eLg&s"
+          alt="E-commerce App"
+          style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+        <div class="card-body">
+          <h5 class="card-title" style="color:orange;">E-commerce App</h5>
+          <p class="card-text">
+            MERN E-Commerce Platform with real-time search, cart, and admin dashboard analytics.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+      <div class="card bg-dark text-white h-100 p-2">
+        <img src="https://s.tmimgcdn.com/scr/1200x627/379300/flynow-responsive-html-template-for-airline-ticket-booking-amp-travel-planning_379300-original.png"
+          alt="Airline Mockup"
+          style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+        <div class="card-body">
+          <h5 class="card-title" style="color:orange;">Airline Booking System Mockup</h5>
+          <p class="card-text">
+            Conceptual UI design for flight booking and seat selection with smooth UX.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+      <div class="card bg-dark text-white h-100 p-2">
+        <img src="https://uizard.io/static/1a4fd5cd5aca4fac7963889aadeafe4c/a8e47/ed1accfd0b959c32106122282df00f4fca048340-1440x835.png"
+          alt="Airline Prototype"
+          style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+        <div class="card-body">
+          <h5 class="card-title" style="color:orange;">Airline Booking Prototype</h5>
+          <p class="card-text">
+            Interactive prototype simulating booking, payments, and ticket management.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+      <div class="card bg-dark text-white h-100 p-2">
+        <img src="https://cdn.prod.website-files.com/5e5d43546b94f97f39c228fa/6579bbd5896de32588322eed_Capstone%20Project-(Compressify.io).webp"
+          alt="Capstone Project"
+          style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+        <div class="card-body">
+          <h5 class="card-title" style="color:orange;">Short Courses Capstone</h5>
+          <p class="card-text">
+            Placeholder for your Short Courses capstone project with responsive layout.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+ <!-- Tools -->
+			          
+ 				<div id="tools" class="container-fluid text-center my-5" 
+     style="max-width: 1200px; margin: 0 auto; padding: 80px 0;">
+  
+  <h2 class="text-center mb-4" style="color: orange; font-weight: 700;">
+    Tools
+  </h2>
+
+  <!-- Front End -->
+  <h4 style="color: orange; margin-bottom: 20px;">Front End</h4>
+  <div class="d-flex justify-content-center flex-wrap gap-4 mt-3 mb-5">
+    <img src="image/logo-html5.png" 
+         style="width:90px; height:90px; object-fit:contain; transition:all 0.3s ease;"
+         onmouseover="this.style.filter='drop-shadow(0 0 15px orange)'; this.style.transform='scale(1.1)';"
+         onmouseout="this.style.filter='none'; this.style.transform='scale(1)';">
+    <img src="image/logo-css3.png" 
+         style="width:90px; height:90px; object-fit:contain; transition:all 0.3s ease;"
+         onmouseover="this.style.filter='drop-shadow(0 0 15px orange)'; this.style.transform='scale(1.1)';"
+         onmouseout="this.style.filter='none'; this.style.transform='scale(1)';">
+    <img src="image/logo-javascript.png" 
+         style="width:90px; height:90px; object-fit:contain; transition:all 0.3s ease;"
+         onmouseover="this.style.filter='drop-shadow(0 0 15px orange)'; this.style.transform='scale(1.1)';"
+         onmouseout="this.style.filter='none'; this.style.transform='scale(1)';">
+    <img src="image/logo-bootstrap.png"
+         style="width:90px; height:90px; object-fit:contain; transition:all 0.3s ease;"
+         onmouseover="this.style.filter='drop-shadow(0 0 15px orange)'; this.style.transform='scale(1.1)';"
+         onmouseout="this.style.filter='none'; this.style.transform='scale(1)';">
+  </div>
+
+  <!-- MEVN -->
+  <h4 style="color: orange; margin-bottom: 20px;">MEVN</h4>
+  <div class="d-flex justify-content-center flex-wrap gap-4 mt-3 mb-5">
+    <img src="image/logo-mongodb.png" 
+         style="width:90px; height:90px; object-fit:contain; transition:all 0.3s ease;"
+         onmouseover="this.style.filter='drop-shadow(0 0 15px orange)'; this.style.transform='scale(1.1)';"
+         onmouseout="this.style.filter='none'; this.style.transform='scale(1)';">
+    <img src="image/logo-expressjs.png" 
+         style="width:90px; height:90px; object-fit:contain; transition:all 0.3s ease;"
+         onmouseover="this.style.filter='drop-shadow(0 0 15px orange)'; this.style.transform='scale(1.1)';"
+         onmouseout="this.style.filter='none'; this.style.transform='scale(1)';">
+    <img src="image/vue.png" 
+         style="width:80px; height:80px; object-fit:contain; transition:all 0.3s ease;"
+         onmouseover="this.style.filter='drop-shadow(0 0 15px orange)'; this.style.transform='scale(1.1)';"
+         onmouseout="this.style.filter='none'; this.style.transform='scale(1)';">
+    <img src="image/Node.js.png" 
+         style="width:90px; height:90px; object-fit:contain; transition:all 0.3s ease;"
+         onmouseover="this.style.filter='drop-shadow(0 0 15px orange)'; this.style.transform='scale(1.1)';"
+         onmouseout="this.style.filter='none'; this.style.transform='scale(1)';">
+  </div>
+
+  <!-- Other Tools -->
+  <h4 style="color: orange; margin-bottom: 20px;">Other Tools</h4>
+  <div class="d-flex justify-content-center flex-wrap gap-4 mt-3 mb-5">
+    <img src="image/logo-git.png" 
+         style="width:90px; height:90px; object-fit:contain; transition:all 0.3s ease;"
+         onmouseover="this.style.filter='drop-shadow(0 0 15px orange)'; this.style.transform='scale(1.1)';"
+         onmouseout="this.style.filter='none'; this.style.transform='scale(1)';">
+    <img src="image/logo-sublime-text-3.png" 
+         style="width:90px; height:90px; object-fit:contain; transition:all 0.3s ease;"
+         onmouseover="this.style.filter='drop-shadow(0 0 15px orange)'; this.style.transform='scale(1.1)';"
+         onmouseout="this.style.filter='none'; this.style.transform='scale(1)';">
+    <img src="image/logo-postman.png" 
+         style="width:90px; height:90px; object-fit:contain; transition:all 0.3s ease;"
+         onmouseover="this.style.filter='drop-shadow(0 0 15px orange)'; this.style.transform='scale(1.1)';"
+         onmouseout="this.style.filter='none'; this.style.transform='scale(1)';">
+    <img src="image/logo-heroku.png" 
+         style="width:90px; height:90px; object-fit:contain; transition:all 0.3s ease;"
+         onmouseover="this.style.filter='drop-shadow(0 0 15px orange)'; this.style.transform='scale(1.1)';"
+         onmouseout="this.style.filter='none'; this.style.transform='scale(1)';">
+  </div>
+
+</div>
+
+
+
+<!-- Contact  -->
+
+
+
+<section id="contact" class="container text-white py-5">
+
+  <h2 class="text-center mb-4" style="color: orange; font-weight: 700;">
+    Contact Me
+  </h2>
+
+  <div class="row g-4 justify-content-center align-items-stretch">
+    <!-- CONTACT FORM -->
+    <div class="col-12 col-md-6 d-flex">
+      <div class="bg-dark bg-opacity-75 p-4 rounded-3 shadow w-100">
+        <form id="contactForm" class="h-100 d-flex flex-column justify-content-between">
+          <div>
+            <div class="mb-3">
+              <label for="formName" class="form-label">Name</label>
+              <input type="text" class="form-control" id="formName" placeholder="Example: Juan Dela Cruz">
+            </div>
+
+            <div class="mb-3">
+              <label for="formEmail" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="formEmail" placeholder="name@example.com">
+            </div>
+
+            <div class="mb-3">
+              <label for="formNumber" class="form-label">Contact Number</label>
+              <input type="number" class="form-control" id="formNumber" placeholder="+639123456789">
+            </div>
+
+            <div class="mb-3">
+              <label for="formSubject" class="form-label">Subject</label>
+              <select id="formSubject" class="form-select">
+                <option selected disabled>Select a topic</option>
+                <option value="1">Project Inquiry</option>
+                <option value="2">Collaboration</option>
+                <option value="3">Other</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="formMessage" class="form-label">Message</label>
+              <textarea class="form-control" id="formMessage" rows="3" placeholder="Type your message here..."></textarea>
+            </div>
+          </div>
+
+          <div class="text-center">
+            <button 
+              type="button" 
+              class="btn btn-warning text-white px-4 fw-bold" 
+              data-bs-toggle="modal" 
+              data-bs-target="#modalDiv">
+              Submit
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- GOOGLE MAP -->
+    <div class="col-12 col-md-6 d-flex">
+      <div class="shadow rounded-3 w-100" 
+           style="border: 3px solid orange; border-radius: 12px; overflow: hidden; height: 100%;">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3858.0316539811964!2d120.98302877492191!3d14.596495477229886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397ca1b6a7b9a3f%3A0x2dd37f4b0b1ce0ff!2sManila%2C%20Metro%20Manila!5e0!3m2!1sen!2sph!4v1696742950000!5m2!1sen!2sph"
+          width="100%" 
+          height="100%" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- SOCIAL ICONS -->
+<div class="container text-center my-4">
+  <a href="https://github.com/" target="_blank" class="mx-2">
+    <img src="https://images.seeklogo.com/logo-png/30/2/github-logo-png_seeklogo-304612.png" height="40" width="40">
+  </a>
+  <a href="https://www.linkedin.com/" target="_blank" class="mx-2">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/960px-LinkedIn_logo_initials.png" height="40" width="40">
+  </a>
+  <a href="https://facebook.com/" target="_blank" class="mx-2">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Facebook_icon.svg" height="40" width="40">
+  </a>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-secondary text-center text-white py-3">
+  <address class="mb-0">
+    Visit us at: <strong>IMMRSS.com</strong><br>
+    Buguis St, Agan Homes, Netherlands
+  </address>
+</footer>
+
+
+								<!-- Bootstrap Script -->
+								<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+								<!-- End of Bootstrap Script -->
+								</body>
+								</html>
+
+
+								<!-- Bootstrap Bundle with Popper -->
+								<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+				</body>
+			</html>
